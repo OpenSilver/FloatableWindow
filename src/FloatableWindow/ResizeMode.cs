@@ -1,4 +1,5 @@
-﻿using System;
+﻿#if !OPENSILVER
+using System;
 
 namespace System.Windows
 {
@@ -10,3 +11,4 @@ namespace System.Windows
         CanResizeWithGrip = 3,
     }
 }
+#endif
